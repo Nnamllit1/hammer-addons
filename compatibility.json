@@ -98,6 +98,20 @@
         "GetResourceManifests",
         "InstallSchemaBindings"
       ]
+    },
+    {
+      "name": "CS2 Asset Browser build 27459479 inspected 2026-12-26",
+      "module": "assetbrowser",
+      "sha256": "2149280d562aad6034dcf951062d33b3b28b20c257c0cb0d7d51c472efd374a1",
+      "machine": 34404,
+      "exports": [
+        "BinaryProperties_GetValue",
+        "CreateInterface",
+        "ExtractModuleMetadata",
+        "GetResourceManifestCount",
+        "GetResourceManifests",
+        "InstallSchemaBindings"
+      ]
     }
   ],
   "logging_profiles": [
